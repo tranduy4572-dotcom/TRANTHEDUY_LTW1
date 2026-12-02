@@ -54,6 +54,7 @@
         nav li{
             flex: 1;
             transform: .8s;
+            
         }
         nav a{
             color:  white;
