@@ -5,21 +5,22 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-    <link rel="stylesheet" href="assets/style.css">
+    <link rel="stylesheet" href="assets/styles.css">
 </head>
 <body>
     <nav class="navbar">
         <a class="brand" href="#">Navbar scroll</a>
         <ul class="menu">
-            <li><a class="active" href="index.php"> liên kết 1</a></li>
+            <li><a class="active" href="index.php"> Home</a></li>
+            <li><a class="active" href="index.php">liên kết 1</a></li>
             <li class="dropdown">
             <a href="#">liên kết 2</a>
             <ul class="submenu">
-                <li>action</li>
-                <li>another</li>
+                <li><a href="#">action </a></li>
+                <li><a href="#">another</a> </li>
             </ul>
         </li>
-        <li><a class="disabled"></a></li>
+        <li><a class="disabled">liên kết 3</a></li>
     
       </ul>
       <form class="search">
@@ -28,5 +29,3 @@
       </form>
     </nav>
     
-</body>
-</html>

@@ -40,7 +40,7 @@ ul{
     padding: 8px;
     display: block;
 }
-.menu a:hover , menu a:active{
+.menu a:hover , .menu a.active{
     color: #fff;
 }
 .menu a.disabled {
@@ -53,10 +53,12 @@ ul{
     display: none;
     position: absolute;
     top: 100%;
-
-}.submenu a{
     color: #212529;
     padding: 6px 16px;
+     background: #fff;
+     min-width: 160px;
+     border-radius: 6px;
+     z-index: 10;
 }
 .submenu a:hover{
     background: #e9ecef ;
@@ -83,7 +85,7 @@ ul{
     border-radius: 6px;
     cursor: pointer;
 }
-search button:hover { background: #198754; color: #fff; }
+.search button:hover { background: #198754; color: #fff; }
 
 /* Nội dung */
 .container { max-width: 1140px; margin: 0 auto; padding: 24px 16px; }
@@ -103,4 +105,29 @@ search button:hover { background: #198754; color: #fff; }
 @media (max-width: 768px) {
   .navbar { flex-wrap: wrap; }
   .footer-grid { grid-template-columns: 1fr; }
+}
+.table{
+    width: 100%;
+    border-collapse: collapse;  
+    /* gop 2 vien o ke nhau thanh 1 duong */
+    font-size: 14px;
+}
+.table th, .table td {
+    border:1px solid #dee2e6;
+    padding: 8px;
+}
+.table thead th{
+    background:  #212529;
+    color: white;
+    text-align: left;
+}
+.table tfoot td{
+    background: #fff3cd;
+    font-weight: bold;
+}
+.text-end{
+    text-align: right;
+}
+.text-center{
+    text-align: center;
 }
