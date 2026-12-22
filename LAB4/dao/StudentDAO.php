@@ -47,6 +47,18 @@ class StudentDAO
         $student->createdAt = $row["created_at"];
         return $student;
     }
+    public function insert(Student $student){
+        $sql = "INSERT INTO student(studentcode, fullname, phone, gender) VALUES(?, ?, ?, ?)";
+        $stmt = $this->conn->prepare($sql);
+        $stmt->bind_param("ssss", 
+        $student->studentCode, 
+        $student->fullName,
+        $student->phone,
+        $student->gender
+        );
+        return $stmt->execute();
+    }
+
     
     
 }
