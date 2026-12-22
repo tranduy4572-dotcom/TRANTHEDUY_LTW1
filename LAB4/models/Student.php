@@ -7,7 +7,7 @@ class Student{
     public string $gender;
     public ?string $createdAt = null;
 
-    public function __construct(string $studentCode, string $fullName, string $phone, string $gender){
+    public function __construct(string $studentCode, string $fullName, ?string $phone, string $gender){
         $this->studentCode = $studentCode;
         $this->fullName = $fullName;
         $this->phone = $phone;

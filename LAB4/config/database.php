@@ -3,9 +3,9 @@ class Database {
     private string $host = "localhost";
     private string $username = "root";
     private string $password = "";
-    private string $database = "students.sql";
+    private string $database = "students";
 
-    public function getConnection(){
+    public function GetConnection(){
         $conn = new mysqli(
             $this->host,
             $this->username,
@@ -14,9 +14,10 @@ class Database {
         );
         if ($conn->connect_error) {
             die("kết nối thất bại ". $conn->connect_error);
-        $conn->set_charset("utf8mb4");
-        return $conn;
+               
         }
+        $conn->set_charset("utf8mb4");
+            return $conn;
     
     }
 }
