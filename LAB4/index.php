@@ -10,7 +10,7 @@ $students = $studentDAO->getALL();
     <section class="mb-5">
         <div class="d-flex justify-content-between mb-3">
             <h4>Danh sách sinh viên </h4>
-            <a href="#" class="btn btn-primary">Thêm sinh viên</a>
+            <a href="add.php" class="btn btn-primary">Thêm sinh viên</a>
         </div>
         <table class="table table-bordered table-hover">
             <thread class="table-dark">

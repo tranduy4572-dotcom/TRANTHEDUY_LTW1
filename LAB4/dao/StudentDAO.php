@@ -48,7 +48,7 @@ class StudentDAO
         return $student;
     }
     public function insert(Student $student){
-        $sql = "INSERT INTO student(studentcode, fullname, phone, gender) VALUES(?, ?, ?, ?)";
+        $sql = "INSERT INTO students (studentcode, fullname, phone, gender, created_at) VALUES (?, ?, ?, ?, NOW())";
         $stmt = $this->conn->prepare($sql);
         $stmt->bind_param("ssss", 
         $student->studentCode, 
